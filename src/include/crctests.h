@@ -1,0 +1,25 @@
+#pragma once
+
+void testCrc8Checksum();
+void testCrc16Checksum();
+void testCrc32Checksum();
+void testCrc16_ibm();
+void testCrc16_arc();
+void testCrc16_ccitt();
+void testCrc16modbus();
+void testCrc16xmodem();
+void testCrc16usb();
+void testCrc16dectr();
+void testCrc32isohdlc();
+void testCrc32c();
+void testCrc64iso();
+void testCrc64ecma182();
+void testCrc64we();
+void testCrc64goiso();
+void testCrc64goecma();
+void testCrc64gowe();
+void testCrcgoiso183();
+void testCrc64goiso184();
+void testCrc64goecma();
+void testCrc64gowe();
+void testCrc64goiso184();

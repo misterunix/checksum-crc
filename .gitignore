@@ -1,0 +1,6 @@
+bin/*
+*.d
+obj/*.o
+
+!*.md
+!LICENSE
